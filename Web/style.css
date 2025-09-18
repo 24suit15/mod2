@@ -1,0 +1,119 @@
+main{
+  min-height: 100px;
+}
+nav a{
+  text-decoration: none;
+}
+li{
+  background-color: yellow;
+}
+ul{
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+}
+.current{
+  text-transform: uppercase;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body style */
+body {
+  font-family: Arial, sans-serif;
+  background-color : light whitesmoke; /* light cream background */
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Skip link */
+.skip {
+  display: block;
+  margin-bottom: 10px;
+  color: red;
+  text-decoration: underline;
+}
+
+/* Navigation bar */
+nav {
+  background: #ddd;
+  padding: 10px;
+}
+nav a {
+  color: purple;
+  text-decoration: underline;
+  margin-right: 15px;
+}
+nav img {
+  vertical-align: middle;
+}
+/* Generic decorated image style */
+.top-img {
+  width: 100%;
+  max-width: 250px;          /* control maximum size */
+  background: white;         /* white frame behind image */
+  padding: 10px;             /* space inside the frame */
+  border: 3px solid #ccc;    /* border around image */
+  border-radius: 12px;       /* rounded corners */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25); /* nice shadow */
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: block;
+  margin: auto;              /* center the image */
+}
+
+/* Hover effect */
+.top-img:hover {
+  transform: scale(1.05); /* zoom a little */
+  box-shadow: 0 6px 16px rgba(0,0,0,0.35);
+  border-color: #666;     /* darker border on hover */
+}
+
+/* Main heading (all pages) */
+h1 {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 2em;
+  color: #1a237e; /* dark blue */
+  margin: 20px 0;
+  font-style: italic;
+}
+
+/* Gallery (for neighborhood + park pages) */
+.gallery {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 10px;
+  margin:20px;
+  justify-items: center;
+  align-items: start;
+}
+.gallery img {
+  background-color: white;
+  padding: 10px;
+  width: 100%;
+  border: 5px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0,2);
+  max-width: 250px;
+  height:auto ;
+
+}
+.pa{
+    background-color:yellow;
+}
+/* Footer */
+footer {
+  background: #ccc;
+  padding: 10px;
+  margin-top: 20px;
+  font-size: 0.9em;
+}
+footer a {
+  color: purple;
+  text-decoration: underline;
+}
